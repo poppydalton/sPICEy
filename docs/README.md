@@ -28,7 +28,7 @@ PepTalk is a pepper exploration application designed for home cooks and pepper e
 
 ## Project
 
-[INDIA — Product Proposal](https://github.com/poppydalton/sPICEy/blob/main/docs/india.md) | [JULIETT — Product Demo](https://github.com/poppydalton/sPICEy/blob/main/docs/juliett.md) | [KILO — Final Delivery & Handoff](https://github.com/poppydalton/sPICEy/blob/main/docs/kilo.md) | [Capabilities](in kilo) | [Individual Reports](https://github.com/poppydalton/sPICEy/wiki)
+[INDIA — Product Proposal](https://github.com/poppydalton/sPICEy/blob/main/docs/india.md) | [JULIETT — Product Demo](https://github.com/poppydalton/sPICEy/blob/main/docs/juliett.md) | [KILO — Final Delivery & Handoff](https://github.com/poppydalton/sPICEy/blob/main/docs/kilo.md) | [Capabilities](https://github.com/poppydalton/sPICEy/issues/23) | [Individual Reports](https://github.com/poppydalton/sPICEy/wiki)
 
 ## Team
 
