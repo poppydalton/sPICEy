@@ -32,5 +32,5 @@ PepTalk is a pepper exploration application designed for home cooks and pepper e
 
 ## Team
 
-| Poppy Dalton | Isabella O'Rear | Elizabeth Shelton | Connor Smith 
+Poppy Dalton | Isabella O'Rear | Elizabeth Shelton | Connor Smith 
 
