@@ -6,7 +6,7 @@ KILO is the final release and professional handoff of PepTalk, a pepper explorat
 
 `DEV tested` → `reviewed` → `team release decision` → `MAIN` → `GitHub Actions` → `GCP production` → `verify` → `tag/release`
 
-`v1.0-Pep-Talk`
+`v1.0-PepTalk`
 
 ## KILO artifact
 
