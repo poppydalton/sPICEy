@@ -8,16 +8,65 @@
   },
   {
     "id": 2,
-    "title": "Cayenne",
-    "description": "Cayenne peppers are usually long, slender, hot varieties of Capsicum annuum. Their heat commonly falls around 30,000–50,000 Scoville Heat Units, though it varies by variety and growing conditions.",
-    "tags": ["Capsicum annuum", "hot", "30,000–50,000 SHU"],
-    "image": "https://static.vecteezy.com/system/resources/previews/055/389/299/non_2x/cayenne-pepper-on-a-transparent-background-showcasing-its-vibrant-red-color-and-curved-shape-suitable-for-culinary-use-and-decoration-cayenne-pepper-isolated-on-transparent-background-free-png.png"
+    "title": "Poblano",
+    "description": "Poblano peppers are broad, dark green peppers native to Puebla, Mexico. They are mild to moderately hot, averaging about 1,500 Scoville Heat Units, and are known as anchos when dried.",
+    "tags": ["Capsicum annuum", "1,500 SHU", "4.5 in"],
+    "image": ""
   },
   {
     "id": 3,
+    "title": "Banana Pepper",
+    "description": "Banana peppers are mild, curved, yellow peppers in the Capsicum annuum species. They are commonly pickled for sandwiches and pizza and are ranked at about 5,000 Scoville Heat Units.",
+    "tags": ["Capsicum annuum", "5,000 SHU", "4.0 in"],
+    "image": ""
+  },
+  {
+    "id": 4,
+    "title": "Jalapeño",
+    "description": "Jalapeños are medium-sized green or red Capsicum annuum peppers. They typically measure about 2.5 inches long and 5,000 Scoville Heat Units, though growing conditions affect their heat.",
+    "tags": ["Capsicum annuum", "5,000 SHU", "2.5 in"],
+    "image": ""
+  },
+  {
+    "id": 5,
+    "title": "Serrano",
+    "description": "Serrano peppers are small, thin-walled peppers from the Capsicum annuum species. They are hotter than jalapeños and typically reach about 15,000 Scoville Heat Units.",
+    "tags": ["Capsicum annuum", "15,000 SHU", "2.0 in"],
+    "image": ""
+  },
+  {
+    "id": 6,
+    "title": "Cayenne",
+    "description": "Cayenne peppers are usually long, slender, hot varieties of Capsicum annuum. Their heat commonly falls around 30,000–50,000 Scoville Heat Units, though it varies by variety and growing conditions.",
+    "tags": ["Capsicum annuum", "40,000 SHU", "2.8 in"],
+    "image": "https://static.vecteezy.com/system/resources/previews/055/389/299/non_2x/cayenne-pepper-on-a-transparent-background-showcasing-its-vibrant-red-color-and-curved-shape-suitable-for-culinary-use-and-decoration-cayenne-pepper-isolated-on-transparent-background-free-png.png"
+  },
+  {
+    "id": 7,
+    "title": "Thai Chili",
+    "description": "Thai chilies are small but potent peppers widely used across Southeast Asian cooking. This ranking places them at about 1.5 inches long and 75,000 Scoville Heat Units.",
+    "tags": ["Capsicum annuum", "75,000 SHU", "1.5 in"],
+    "image": ""
+  },
+  {
+    "id": 8,
+    "title": "Habanero",
+    "description": "Habanero peppers are lantern-shaped Capsicum chinense peppers known for their fruity flavor and intense heat. They average about 350,000 Scoville Heat Units.",
+    "tags": ["Capsicum chinense", "350,000 SHU", "2.0 in"],
+    "image": ""
+  },
+  {
+    "id": 9,
+    "title": "Ghost Pepper",
+    "description": "The Ghost Pepper, also called Bhut Jolokia, is a Capsicum chinense hybrid associated with northeastern India. It is listed at about 1,000,000 Scoville Heat Units and roughly 3 inches long.",
+    "tags": ["Capsicum chinense", "1,000,000 SHU", "3.0 in"],
+    "image": ""
+  },
+  {
+    "id": 10,
     "title": "Carolina Reaper",
     "description": "The Carolina Reaper is a Capsicum chinense hybrid bred by Ed Currie. Guinness World Records recognized it in 2013 as the world's hottest chili pepper, with an average heat of 1,641,183 Scoville Heat Units.",
-    "tags": ["Capsicum chinense", "extremely hot", "1,641,183 SHU"],
+    "tags": ["Capsicum chinense", "2,000,000 SHU", "2.2 in"],
     "image": "https://cdn.shopify.com/s/files/1/0328/4621/7351/files/Elijah_s_Xtreme_Carolina_Reaper_1.webp?v=1722452407"
   }
 ]
