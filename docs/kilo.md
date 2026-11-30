@@ -10,7 +10,7 @@ KILO is the final release and professional handoff of PepTalk, a pepper explorat
 
 ## KILO artifact
 
-- **Production app:** [PepTalk Production App]
+- **Production app:** [PepTalk Production App](https://elizabeth.barrycumbie.com/)
 - **Final release:** [PepTalk Final Release](https://github.com/poppydalton/sPICEy/releases)
 - **Capabilities:** [PepTalk Capabilities](https://github.com/poppydalton/sPICEy/issues/23)
 - **Important decisions:** [PepTalk Important Decisions](https://github.com/poppydalton/sPICEy/issues/24)
@@ -25,12 +25,12 @@ KILO is the final release and professional handoff of PepTalk, a pepper explorat
 - **Users:** Home cooks and pepper enthusiasts interested in learning about peppers and using them in cooking.
 - **Architecture:** HTML, CSS, JavaScript, Node.js, and Express.
 - **Major dependencies:** Node.js, npm, Express, and the packages listed in `package.json`.
-- **Required env variables (NO VALUES):** Document any environment variables required by the application.
+- **Required env variables (NO VALUES):** `MONGO_URI` — MongoDB connection string used by `server/mongo.js`.
 - **Local setup:** Clone the repository and follow the project's verified setup instructions.
 - **Database/data:** The previously reviewed application uses JSON files, including `data/facts.json` and `data/projects.json`, along with browser storage.
-- **Deployment:** Document the actual DEV and production deployment process.
+- **Deployment:** The project includes a GitHub Actions workflow named `deploy-main-to-gcp.yml` for deploying the MAIN branch to GCP. Render was also used for the development environment. Document and verify the current deployment status of each environment.
 - **Integrations:** GitHub, Render, and any verified application integrations.
-- **Known limitations:** Demonstration authentication and Gist-saving functionality require further review.
+- **Known limitations:** Pepper information must currently be added manually because the API integration is not currently working.
 - **Next moves:** Expand pepper information, improve recipe discovery, and continue developing application features.
 
 ## Ownership + lifecycle
