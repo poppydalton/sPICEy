@@ -11,28 +11,28 @@
     "title": "Poblano",
     "description": "Poblano peppers are broad, dark green peppers native to Puebla, Mexico. They are mild to moderately hot, averaging about 1,500 Scoville Heat Units, and are known as anchos when dried.",
     "tags": ["Capsicum annuum", "1,500 SHU", "4.5 in"],
-    "image": ""
+    "image": "https://www.lettucegrow.com/cdn/shop/files/poblano.png?v=1781776695&width=1024"
   },
   {
     "id": 3,
     "title": "Banana Pepper",
     "description": "Banana peppers are mild, curved, yellow peppers in the Capsicum annuum species. They are commonly pickled for sandwiches and pizza and are ranked at about 5,000 Scoville Heat Units.",
     "tags": ["Capsicum annuum", "5,000 SHU", "4.0 in"],
-    "image": ""
+    "image": "https://hausbeck.com/wp-content/uploads/2020/02/BananaPeppers-sq2.png"
   },
   {
     "id": 4,
     "title": "Jalapeño",
     "description": "Jalapeños are medium-sized green or red Capsicum annuum peppers. They typically measure about 2.5 inches long and 5,000 Scoville Heat Units, though growing conditions affect their heat.",
     "tags": ["Capsicum annuum", "5,000 SHU", "2.5 in"],
-    "image": ""
+    "image": "https://www.kroger.com/product/images/large/front/0000000054202"
   },
   {
     "id": 5,
     "title": "Serrano",
     "description": "Serrano peppers are small, thin-walled peppers from the Capsicum annuum species. They are hotter than jalapeños and typically reach about 15,000 Scoville Heat Units.",
     "tags": ["Capsicum annuum", "15,000 SHU", "2.0 in"],
-    "image": ""
+    "image": "https://www.lettucegrow.com/cdn/shop/files/serrano-pepper-benefits-pepper-b_grande.png?v=1750890036"
   },
   {
     "id": 6,
@@ -46,21 +46,21 @@
     "title": "Thai Chili",
     "description": "Thai chilies are small but potent peppers widely used across Southeast Asian cooking. This ranking places them at about 1.5 inches long and 75,000 Scoville Heat Units.",
     "tags": ["Capsicum annuum", "75,000 SHU", "1.5 in"],
-    "image": ""
+    "image": "https://www.lettucegrow.com/cdn/shop/files/Pepper_Thai_Harvest.png?v=1750893263&width=1080"
   },
   {
     "id": 8,
     "title": "Habanero",
     "description": "Habanero peppers are lantern-shaped Capsicum chinense peppers known for their fruity flavor and intense heat. They average about 350,000 Scoville Heat Units.",
     "tags": ["Capsicum chinense", "350,000 SHU", "2.0 in"],
-    "image": ""
+    "image": "https://schnucks.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fschnucks-item-catalog%2F780143.20250821065031.png&w=640&q=75"
   },
   {
     "id": 9,
     "title": "Ghost Pepper",
     "description": "The Ghost Pepper, also called Bhut Jolokia, is a Capsicum chinense hybrid associated with northeastern India. It is listed at about 1,000,000 Scoville Heat Units and roughly 3 inches long.",
     "tags": ["Capsicum chinense", "1,000,000 SHU", "3.0 in"],
-    "image": ""
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpAWJjcjJBhbfRiiQAna75iJeKqOYOfIV8aZidGG7MdA&s=10"
   },
   {
     "id": 10,
