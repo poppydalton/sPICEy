@@ -9,8 +9,8 @@ KILO is the final release and professional handoff of PepTalk, a pepper explorat
 `v1.0-PepTalk`
 
 ## KILO artifact
-- **Production app** [PepTalk Production App](https://dandelionparade.onrender.com)
-- **Dev app:** [Dev App](https://elizabeth.barrycumbie.com/)
+- **Production app** [PepTalk Production App](https://elizabeth.barrycumbie.com/)
+- **Dev app:** [Dev App](https://dandelionparade.onrender.com)
 - **Final release:** [PepTalk Final Release](https://github.com/poppydalton/sPICEy/releases)
 - **Capabilities:** [PepTalk Capabilities](https://github.com/poppydalton/sPICEy/issues/23)
 - **Important decisions:** [PepTalk Important Decisions](https://github.com/poppydalton/sPICEy/issues/24)
